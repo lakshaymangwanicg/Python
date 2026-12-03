@@ -100,11 +100,11 @@ print(type(numbers))
 # 13. Try to change an element in a tuple.
 # Observe the error and explain why it occurs.
 
-numbers = (10, 20, 30)
+# numbers = (10, 20, 30)
 
-numbers[1] = 100
+# numbers[1] = 100
 
-print(numbers)
+# print(numbers)
 
 # Error: TypeError
 # Tuples are immutable, which means we cannot change their elements
