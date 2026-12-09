@@ -1,4 +1,11 @@
-marks =(input("Enter Marks: ")).split("/")
-total = 0
+marks = (input("Enter Marks: ")).split("/")
 for i in marks:
-        print(i)
+        total = 0
+        student = i.split()
+        for j in student:
+                total += int(j)
+        avg = total / len(student)
+        print("Marks:", student)
+        print("Total:", total)
+        print("Average:", avg)
+        print()
