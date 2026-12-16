@@ -1,6 +1,6 @@
 total = 0
 count = 0
-with open("marks.txt", "r", encoding="utf-8") as file:
+with open("01.students.txt", "r", encoding="utf-8") as file:
     for line in file:
         text = line.strip()
         if text != "":
