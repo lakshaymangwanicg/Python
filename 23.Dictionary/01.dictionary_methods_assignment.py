@@ -300,6 +300,16 @@ dish = input("Enter Dish Name: ").title().split(" ")
 quant = (input("Enter Quantity of dishes: ")).split(" ")
 order = {}
 print()
+# try:
+#     if len(dish) == len(quant):
+#         print("Continue")
+#     else:
+#         raise ValueError("Enter Valid inputs: ")
+
+# except Exception as error:
+#     print(error)
+
+    
 for i in range(len(dish)):
     if dish[i] in menu:
         order.update({dish[i]:quant[i]})
