@@ -1,2 +1,1 @@
-word = input("Enter a String: ").split()
-print(" ".join(word[::-1]))
+print(" ".join(input("Enter a String: ").split()[::-1]))
